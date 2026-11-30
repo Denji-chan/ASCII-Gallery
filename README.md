@@ -5,16 +5,30 @@
 <h1 align="center">ASCII GALLERY</h1>
 
 <p align="center">
-  <a href="https://github.com/Denji-chan/ascii-gallery/graphs/contributors"><img src="https://img.shields.io/github/contributors/Denji-chan/ascii-gallery?style=for-the-badge&labelColor=000000&color=ffffff" alt="Contributors"></a>
-  <a href="https://github.com/Denji-chan/ascii-gallery/network/members"><img src="https://img.shields.io/github/forks/Denji-chan/ascii-gallery?style=for-the-badge&labelColor=000000&color=ffffff" alt="Forks"></a>
-  <a href="https://github.com/Denji-chan/ascii-gallery/stargazers"><img src="https://img.shields.io/github/stars/Denji-chan/ascii-gallery?style=for-the-badge&labelColor=000000&color=ffffff" alt="Stars"></a>
-  <a href="https://github.com/Denji-chan/ascii-gallery/issues"><img src="https://img.shields.io/github/issues/Denji-chan/ascii-gallery?style=for-the-badge&labelColor=000000&color=ffffff" alt="Issues"></a>
-  <a href="https://github.com/Denji-chan/ascii-gallery/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Denji-chan/ascii-gallery?style=for-the-badge&labelColor=000000&color=ffffff" alt="License"></a>
+    <a href="https://github.com/denji-chan/ascii-gallery/graphs/contributors">
+        <img src="https://img.shields.io/github/contributors/denji-chan/ascii-gallery?style=for-the-badge&labelColor=000000&color=ffffff" alt="Contributors">
+    </a>
+    &nbsp;&nbsp; 
+    <a href="https://github.com/denji-chan/ascii-gallery/network/members">
+        <img src="https://img.shields.io/github/forks/denji-chan/ascii-gallery?style=for-the-badge&labelColor=000000&color=ffffff" alt="Forks">
+    </a>
+    &nbsp;&nbsp; 
+    <a href="https://github.com/denji-chan/ascii-gallery/stargazers">
+        <img src="https://img.shields.io/github/stars/denji-chan/ascii-gallery?style=for-the-badge&labelColor=000000&color=ffffff" alt="Stars">
+    </a>
+    &nbsp;&nbsp; 
+    <a href="https://github.com/denji-chan/ascii-gallery/issues">
+        <img src="https://img.shields.io/github/issues/denji-chan/ascii-gallery?style=for-the-badge&labelColor=000000&color=ffffff" alt="Issues">
+    </a>
+    &nbsp;&nbsp; 
+    <a href="https://github.com/denji-chan/ascii-gallery/blob/main/LICENSE">
+        <img src="https://img.shields.io/github/license/denji-chan/ascii-gallery?style=for-the-badge&labelColor=000000&color=ffffff" alt="License">
+    </a>
 </p>
 
 ---
 
-## About The Project
+## ✦ About The Project ✦
 
 **ASCII Gallery** is an open source collection of animations and simulations that live entirely inside your terminal.
 
