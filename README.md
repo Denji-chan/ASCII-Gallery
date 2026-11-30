@@ -28,7 +28,7 @@
 
 ---
 
-## ✦ About The Project ✦
+<h2 align="center">✦ About The Project ✦</h2>
 
 **ASCII Gallery** is an open source collection of animations and simulations that live entirely inside your terminal.
 
