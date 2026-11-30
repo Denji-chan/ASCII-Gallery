@@ -9,7 +9,7 @@
         <img src="https://img.shields.io/github/contributors/denji-chan/ascii-gallery?style=for-the-badge&labelColor=000000&color=ffffff" alt="Contributors">
     </a>
     &nbsp;&nbsp; 
-    <a style="text-style: none" href="https://github.com/denji-chan/ascii-gallery/network/members">
+    <a href="https://github.com/denji-chan/ascii-gallery/network/members">
         <img src="https://img.shields.io/github/forks/denji-chan/ascii-gallery?style=for-the-badge&labelColor=000000&color=ffffff" alt="Forks">
     </a>
     &nbsp;&nbsp; 
